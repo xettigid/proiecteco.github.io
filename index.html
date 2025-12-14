@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- META CHARSET: ensures proper text rendering -->
+    <meta charset="UTF-8">
+
+    <!-- VIEWPORT: makes site responsive on mobile devices -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO TITLE: very important for Google search results -->
+    <title>Learn How to Fly in 4 Weeks | Digital Flying Guide</title>
+
+    <!-- SEO DESCRIPTION: summary shown in search engines -->
+    <meta name="description" content="Learn How to Fly in 4 Weeks is a step-by-step digital guide that teaches beginners the fundamentals of flying with confidence.">
+
+    <!-- INTERNAL CSS: you can move this to a separate .css file later -->
+    <style>
+        /* BASIC RESET: removes default browser spacing */
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif; /* Easy-to-read font */
+            background-color: #f4f9ff; /* Light sky-like background */
+            color: #1a1a1a; /* Dark text for readability */
+        }
+
+        /* HEADER STYLING */
+        header {
+            background: linear-gradient(to right, #4facfe, #00f2fe); /* Flying/sky theme */
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        /* MAIN TITLE (H1): only ONE H1 for SEO */
+        h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+
+        /* BOOK COVER IMAGE STYLING */
+        .book-cover {
+            width: 200px; /* Controls image size – change this value */
+            max-width: 80%; /* Keeps it responsive on mobile */
+            margin-top: 25px; /* Space above the image */
+        }
+		
+		/* LOOK IMAGE STYLING */
+        .lock {
+            width: 50px; /* Controls image size – change this value */
+            max-width: 80%; /* Keeps it responsive on mobile */
+            margin-top: 25px; /* Space above the image */
+        }
+
+        /* CTA BUTTON STYLING */
+        .cta-button {
+            background-color: #ffcc00; /* High-contrast color */
+            color: #000;
+            padding: 15px 30px;
+            text-decoration: none; /* Removes underline */
+            font-weight: bold;
+            border-radius: 8px;
+            display: inline-block;
+            margin-top: 20px;
+            transition: transform 0.3s, box-shadow 0.3s; /* Hover animation */
+        }
+
+        /* CTA HOVER EFFECT */
+        .cta-button:hover {
+            transform: translateY(-3px); /* Small lift effect */
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+        }
+
+        /* SECTION WRAPPER */
+        section {
+            padding: 50px 20px;
+            max-width: 1000px;
+            margin: auto; /* Centers content */
+        }
+
+        /* BENEFITS GRID */
+        .benefits {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); /* Responsive grid */
+            gap: 20px;
+        }
+
+        /* BENEFIT CARD */
+        .card {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+
+        /* CARD HOVER EFFECT */
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        /* TESTIMONIALS SECTION */
+        .testimonials {
+            background-color: #eaf6ff;
+        }
+
+        /* AUTHOR IMAGE */
+        .author img {
+            width: 150px;
+            border-radius: 50%; /* Makes image circular */
+        }
+
+        /* FOOTER STYLING */
+        footer {
+            background-color: #0b3c5d;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        /* RESPONSIVE TEXT SIZE FOR SMALL SCREENS */
+        @media (max-width: 600px) {
+            h1 {
+                font-size: 2em;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER / HERO SECTION -->
+    <header id="top">
+        <h1>Learn How to Fly in 4 Weeks</h1>
+        <p>Your step-by-step digital guide to mastering the fundamentals of flying.</p>
+
+        <!-- BOOK COVER IMAGE: placed under the title -->
+        <img src="C:\Users\KATANA\Downloads\ChatGPT Image Dec 14, 2025, 02_22_03 PM.png" alt="Learn How to Fly in 4 Weeks book cover" class="book-cover">
+
+        <!-- MAIN CTA: anchors to checkout section -->
+        <a href="#buy" class="cta-button">Buy the Guide Now</a>
+    </header>
+
+    <!-- BENEFITS SECTION -->
+    <section id="benefits">
+        <h2>What You Will Learn</h2>
+
+        <div class="benefits">
+            <div class="card">
+                <h3>Week-by-Week Structure</h3>
+                <p>Clear lessons that build confidence and skills progressively.</p>
+            </div>
+
+            <div class="card">
+                <h3>Beginner Friendly</h3>
+                <p>No previous flying knowledge required to get started.</p>
+            </div>
+
+            <div class="card">
+                <h3>Safety First</h3>
+                <p>Learn essential safety principles and best practices.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS SECTION -->
+    <section class="testimonials" id="reviews">
+        <h2>What Readers Say</h2>
+
+        <div class="benefits">
+            <div class="card">
+                <p>"This guide made flying feel achievable and exciting."</p>
+                <strong>- Alex R.</strong>
+            </div>
+
+            <div class="card">
+                <p>"Simple explanations and great structure. Highly recommend."</p>
+                <strong>- Jamie L.</strong>
+            </div>
+
+            <div class="card">
+                <p>"Perfect for beginners who want real progress."</p>
+                <strong>- Taylor M.</strong>
+            </div>
+        </div>
+    </section>
+
+    <!-- AUTHOR SECTION -->
+    <section class="author" id="author">
+        <h2>About the Author</h2>
+        <img src="C:\Users\KATANA\Downloads\ChatGPT Image Dec 14, 2025, 02_54_04 PM.png" alt="Author portrait">
+        <p>John Skywalker is a certified flight instructor with over 10 years of experience teaching beginners how to fly safely and confidently.</p>
+    </section>
+
+    <!-- SALES / CHECKOUT SECTION -->
+    <section id="buy">
+        <h2>Get Instant Access</h2>
+        <p><strong>Price:</strong> $29 – One-time payment</p>
+        <p>Secure checkout • Instant digital download</p>
+		<img src="C:\Users\KATANA\Downloads\lock_15600735.png" alt="Lock Image" class="lock">
+
+        <!-- FINAL CTA -->
+        <a href="#" class="cta-button">Download the Flying Guide</a>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2025 Learn How to Fly. All rights reserved.</p>
+        <a href="#top" style="color:white;">Back to top</a>
+    </footer>
+
+</body>
+</html>
